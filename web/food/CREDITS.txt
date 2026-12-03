@@ -1,0 +1,64 @@
+Sample food photos for FoodSaver UM's demo listings.
+All come from Wikimedia Commons. They were cropped to 4:3 and resized to 960x720;
+otherwise unchanged. Photos under a CC BY-SA licence are shared here under that same licence.
+These are stand-in photos: they are not pictures of food at UM's cafeterias.
+
+nasi-campur.jpg
+  Nasi ramas ayam goreng.JPG
+  by Midori - CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Nasi_ramas_ayam_goreng.JPG
+
+nasi-ayam-kunyit.jpg
+  Nasi kuning kotak box.jpg
+  by Wiwik P - CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Nasi_kuning_kotak_box.jpg
+
+shawarma.jpg
+  Shawarma-sandwich-01.jpg
+  by Vera Yu and David Li - CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Shawarma-sandwich-01.jpg
+
+chicken-chop.jpg
+  Chicken chop,a unique dish of Malaysia.jpg
+  by Shadowsnuggles - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Chicken_chop,a_unique_dish_of_Malaysia.jpg
+
+nasi-kukus.jpg
+  Nasi bungkus ayam goreng.JPG
+  by Sakurai Midori - CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Nasi_bungkus_ayam_goreng.JPG
+
+nasi-goreng-kampung.jpg
+  Nasi Goreng Kampung Telur Mata dan Teh O Ais (29 Mei 2024).jpg
+  by AcMY01 - CC0
+  https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Kampung_Telur_Mata_dan_Teh_O_Ais_(29_Mei_2024).jpg
+
+nasi-ayam.jpg
+  Hainanese chicken rice.jpg
+  by Misaochan - CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Hainanese_chicken_rice.jpg
+
+kuih.jpg
+  Kuih-muih 1 Bazaar Ramadan BSP.jpg
+  by Countryball mys123 - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Kuih-muih_1_Bazaar_Ramadan_BSP.jpg
+
+bread.jpg
+  Fresh made bread 05.jpg
+  by FranHogan - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg
+
+pizza.jpg
+  Whole cheese pizza sliced into eight pieces inside a cardboard delivery box.jpg
+  by Oleg Yunakov - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Whole_cheese_pizza_sliced_into_eight_pieces_inside_a_cardboard_delivery_box.jpg
+
+spaghetti.jpg
+  Spaghetti Bolognese - Figaros, Brighton 2023-10-06.jpg
+  by Andy Li - CC0
+  https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_-_Figaros,_Brighton_2023-10-06.jpg
+
+karipap.jpg
+  Curry puffs (1862141216).jpg
+  by Upendra Kanda - CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Curry_puffs_(1862141216).jpg

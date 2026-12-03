@@ -1,0 +1,123 @@
+/*
+  FoodSaver UM tokens, in the style of Apple's interfaces:
+  the system font, grouped grey backgrounds with white surfaces, hairline separators,
+  translucent bars, and one tint (green: food that was saved) for actions and "now".
+  Every text colour below passes 4.5:1 on the surfaces it is used on, in light and dark.
+
+  The g0..g7 ramp (surface -> ink) is kept so every screen shares the same greys:
+  g0 surface, g1-g3 fills and lines, g5 secondary text, g7 text.
+*/
+:root {
+  color-scheme: light;
+
+  --bg: #f2f2f7; /* grouped page background */
+  --surface: #ffffff;
+  --fill: rgba(118, 118, 128, 0.12); /* search field, segmented track, input fill */
+  --fill-strong: rgba(118, 118, 128, 0.2);
+  --separator: rgba(60, 60, 67, 0.18);
+  --material: rgba(255, 255, 255, 0.72); /* translucent bars */
+  --material-solid: #f9f9fb;
+  --scrim: rgba(0, 0, 0, 0.32);
+
+  --g0: #ffffff;
+  --g1: #f5f5f7;
+  --g2: #e8e8ed;
+  --g3: #d2d2d7;
+  --g4: #aeaeb2;
+  --g5: #6e6e73;
+  --g6: #424245;
+  --g7: #1d1d1f;
+
+  --tint: #1a7f37; /* 5.1:1 with white */
+  --tint-press: #156d2f;
+  --on-tint: #ffffff;
+  --tint-soft: rgba(26, 127, 55, 0.12);
+  --tint-text: #1a7f37;
+
+  --sale: #d70015; /* "% off" and closing soon */
+  --cooked: #c2410c;
+  --packaged: #0066cc;
+  --ok: #1a7f37;
+  --ok-tint: rgba(26, 127, 55, 0.12);
+  --err: #d70015;
+  --err-tint: rgba(215, 0, 21, 0.08);
+
+  --data-saved: #1a7f37;
+  --data-waste: #d70015;
+
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-code: ui-monospace, 'SF Mono', 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  --r-s: 8px;
+  --r-m: 12px;
+  --r-l: 16px;
+  --r-xl: 22px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-lift: 0 2px 6px rgba(0, 0, 0, 0.06), 0 16px 40px rgba(0, 0, 0, 0.12);
+  --shadow-sheet: 0 -1px 0 rgba(0, 0, 0, 0.04), 0 -12px 48px rgba(0, 0, 0, 0.18);
+  --tabbar-h: 56px;
+  --topbar-h: 52px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --fill: rgba(118, 118, 128, 0.24);
+    --fill-strong: rgba(118, 118, 128, 0.36);
+    --separator: rgba(84, 84, 88, 0.6);
+    --material: rgba(28, 28, 30, 0.72);
+    --material-solid: #1c1c1e;
+    --scrim: rgba(0, 0, 0, 0.55);
+
+    --g0: #1c1c1e;
+    --g1: #242426;
+    --g2: #2c2c2e;
+    --g3: #3a3a3c;
+    --g4: #545458;
+    --g5: #a1a1a6;
+    --g6: #d1d1d6;
+    --g7: #f5f5f7;
+
+    --tint: #32d74b;
+    --tint-press: #2bbd42;
+    --on-tint: #002b0b;
+    --tint-soft: rgba(50, 215, 75, 0.16);
+    --tint-text: #32d74b;
+
+    --sale: #ff6961;
+    --cooked: #ff9f0a;
+    --packaged: #64aaff;
+    --ok: #32d74b;
+    --ok-tint: rgba(50, 215, 75, 0.16);
+    --err: #ff6961;
+    --err-tint: rgba(255, 105, 97, 0.14);
+
+    --data-saved: #32d74b;
+    --data-waste: #ff6961;
+
+    --shadow-card: 0 0 0 1px rgba(255, 255, 255, 0.06);
+    --shadow-lift: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 16px 40px rgba(0, 0, 0, 0.5);
+    --shadow-sheet: 0 0 0 1px rgba(255, 255, 255, 0.08);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --material: var(--material-solid);
+  }
+}
+@media (prefers-contrast: more) {
+  :root {
+    --material: var(--material-solid);
+    --separator: var(--g4);
+    --fill: var(--g2);
+  }
+}

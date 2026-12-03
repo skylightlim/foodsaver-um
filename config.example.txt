@@ -1,0 +1,12 @@
+# FoodSaver UM AI settings
+# 1. Copy this file and name the copy config.txt (same folder).
+# 2. Fill in the three values below.
+# 3. NEVER commit config.txt - it is listed in .gitignore.
+#
+# Any OpenAI-compatible "chat completions" API works (ILMUCode, OpenAI, Groq, ...).
+# Copy the endpoint URL and model name from your provider's API docs.
+# Without a valid config.txt the app still runs and uses offline fallbacks.
+
+API_KEY=PASTE_YOUR_KEY_HERE
+API_URL=https://YOUR-PROVIDER-HOST/v1/chat/completions
+MODEL=your-model-name
