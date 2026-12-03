@@ -11,6 +11,8 @@ Cafeterias at UM throw away unsold food every night, student events end with tra
 
 **Nobody logs in.** Students and stalls all see the same app; only the campus office signs in. An AI helper suggests discounts, finds the best meal for a budget and writes the campus waste report.
 
+**Try the demo:** https://skylightlim.github.io/foodsaver-um/ runs the GUI in demo mode: the same rules in JavaScript, with sample data kept in your own browser (so food you share there is only visible to you). The real app runs on Java; see *Run it*.
+
 FoodSaver also helps stalls **cook less in the first place**. Its campus calendar knows the public holidays, UM semester breaks and exams, and events near each stall. From that and each stall's own leftovers, Java works out how many portions of each dish to cook on a given day, and the AI explains the plan.
 
 ## How it addresses the SDGs
